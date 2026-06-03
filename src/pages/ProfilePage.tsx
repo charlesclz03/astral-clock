@@ -98,7 +98,7 @@ export function ProfilePage({
     <div className="page-stack">
       <section className="profile-panel">
         <div className="section-heading section-heading--split">
-          <h2>Stored profile</h2>
+          <h2>Your profile</h2>
           {!isEditing ? (
             <button
               className="ghost-button ghost-button--compact"
@@ -120,8 +120,7 @@ export function ProfilePage({
           ) : null}
         </div>
         <p className="muted">
-          Your profile is always local. Edit your details and save only when you
-          are ready.
+          Your profile is local. Edit and save only when you&apos;re ready.
         </p>
 
         {isEditing ? (
@@ -195,7 +194,7 @@ export function ProfilePage({
                 </span>
               ) : (
                 <span className="field-hint" id="profile-birth-time-hint">
-                  Helps keep the time reading in your profile consistent.
+                  Helps keep reading timing in your profile consistent.
                 </span>
               )}
             </label>
@@ -288,10 +287,10 @@ export function ProfilePage({
       <section className="privacy-note">
         <ShieldCheck aria-hidden="true" size={20} />
         <div>
-          <h2>Local-only in Phase 1</h2>
+        <h2>Local-only in Phase 1</h2>
           <p>
             Your profile, beta feedback drafts, and reflection notes stay in this
-            browser only. Astral Clock does not use backend accounts yet.
+            browser only. No backend account is required.
           </p>
         </div>
       </section>

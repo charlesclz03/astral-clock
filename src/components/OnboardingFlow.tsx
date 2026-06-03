@@ -101,8 +101,8 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
             <p className="eyebrow">Step 1</p>
             <h1 id="onboarding-title">Tell us what you want us to remember.</h1>
             <p className="muted">
-              A calm first setup is enough to start your daily reading. Your name
-              is optional; your birth date helps generate your personal rhythm.
+              A calm first setup is enough to start. Your name is optional; your
+              birth date helps create your daily rhythm.
             </p>
             <label htmlFor="onboarding-display-name">
               <span>Display name</span>
@@ -115,7 +115,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
                 type="text"
                 value={draft.displayName}
               />
-              <span className="field-hint">
+                <span className="field-hint">
                 Optional. It is used for a gentle greeting and stays on this
                 device only.
               </span>
@@ -140,8 +140,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
                 </span>
               ) : (
                 <span className="field-hint" id="birth-date-hint">
-                  This date is used to build the core number your dashboard is based
-                  on.
+                  This date helps build the core number behind today&apos;s reading.
                 </span>
               )}
             </label>
@@ -153,9 +152,8 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
             <p className="eyebrow">Step 2</p>
             <h1 id="onboarding-title">Add your birth context.</h1>
             <p className="muted">
-              Time and birthplace help keep your daily timing reading steady and
-              local. We do not use lookup services, and nothing is sent outside
-              your browser.
+              Time and birthplace keep your reading steady and personal. Nothing is
+              sent outside this device, and no lookup service is used.
             </p>
             <p className="muted">
               You can use your approximate time if you do not know the exact one.
@@ -180,7 +178,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
                 </span>
               ) : (
                 <span className="field-hint" id="birth-time-hint">
-                  Approximate time is fine for the beta.
+                  Approximate time is fine for this beta.
                 </span>
               )}
             </label>
@@ -218,8 +216,8 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
             <p className="eyebrow">Step 3</p>
             <h1 id="onboarding-title">Choose your light.</h1>
             <p className="muted">
-              Auto uses your local clock for day/night comfort. You can change this
-              in Profile any time.
+              Auto follows your device&apos;s day/night pattern. You can change it in
+              Profile any time.
             </p>
             <ThemeSegmentedControl
               legend="Theme preference"
@@ -231,7 +229,7 @@ export function OnboardingFlow({ onComplete }: OnboardingFlowProps) {
 
         {attemptedSubmit && !stepIsValid ? (
           <p className="form-error" role="alert">
-            Please complete the required fields in this step to continue.
+            Please complete this step to continue.
           </p>
         ) : null}
 

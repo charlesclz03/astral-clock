@@ -95,12 +95,10 @@ export function TodayPage({ now, profile }: TodayPageProps) {
             <h2>Begin your daily ritual</h2>
           </div>
           <p>
-            Add your birth date, birth time, and birthplace during onboarding so
-            Astral Clock can prepare today&apos;s local reading.
+            Complete onboarding first so Astral Clock can prepare your local reading.
           </p>
           <p className="decode-empty-state">
-            If this feels unexpected, complete onboarding again from the Profile tab
-            to refresh your details.
+            If your details look off, open Profile and re-enter them there.
           </p>
         </section>
       </div>
@@ -246,7 +244,7 @@ export function TodayPage({ now, profile }: TodayPageProps) {
       <section className="reflection-panel">
         <span>Reflection prompt</span>
         <h2>{reading.reflection}</h2>
-        <p>Let one honest sentence be enough.</p>
+        <p>One honest sentence is enough.</p>
 
         <label htmlFor="today-reflection-notes">
           <span>Reflection notes (optional)</span>
@@ -254,11 +252,11 @@ export function TodayPage({ now, profile }: TodayPageProps) {
             aria-describedby="today-reflection-notes-hint"
             id="today-reflection-notes"
             onChange={handleReflectionChange}
-            placeholder="Add one sentence you want to keep for tomorrow."
+            placeholder="Add one sentence you want to remember tomorrow."
             value={reflectionDraft.text}
           />
           <span className="field-hint" id="today-reflection-notes-hint">
-            Saved locally only. This is optional and does not affect the ritual.
+            Optional. Saved locally only and does not affect your ritual output.
           </span>
         </label>
 
@@ -269,7 +267,7 @@ export function TodayPage({ now, profile }: TodayPageProps) {
             onClick={handleSaveReflection}
             type="button"
           >
-            Save reflection
+            Save reflection note
           </button>
           <button
             className="ghost-button"
@@ -335,8 +333,8 @@ export function TodayPage({ now, profile }: TodayPageProps) {
           <h2>Beta feedback</h2>
         </div>
         <p className="muted">
-          Optional and local-only. Nothing is sent automatically in Phase 2. Use Copy
-          and paste the summary to Bidi manually.
+          Optional and local-only. Nothing is sent automatically. Use Copy + paste
+          to share with Bidi.
         </p>
 
         {betaFeedbackQuestionConfig.map((question: BetaFeedbackQuestionConfig) => (
@@ -371,23 +369,23 @@ export function TodayPage({ now, profile }: TodayPageProps) {
             aria-describedby="beta-feedback-notes-hint"
             id="beta-feedback-notes"
             onChange={handleNotesChange}
-            placeholder="Was anything confusing, useful, or visually off?"
+            placeholder="One useful point about clarity, usefulness, or visuals."
             value={feedbackDraft.notes}
           />
           <span className="field-hint" id="beta-feedback-notes-hint">
-            Share one short sentence about usefulness, clarity, or visual feel.
+            One short sentence makes this easier to review.
           </span>
         </label>
 
-        <button
-          className="primary-button"
-          disabled={!hasFeedbackContent}
-          onClick={handleCopyFeedback}
-          type="button"
-        >
-          <Copy aria-hidden="true" size={18} />
-          Copy feedback summary
-        </button>
+          <button
+            className="primary-button"
+            disabled={!hasFeedbackContent}
+            onClick={handleCopyFeedback}
+            type="button"
+          >
+            <Copy aria-hidden="true" size={18} />
+            Copy feedback summary
+          </button>
 
         {copyMessage ? (
           <p className="feedback-copy-state" role="status">
